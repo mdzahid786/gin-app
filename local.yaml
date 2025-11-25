@@ -1,0 +1,7 @@
+env: local
+#db_host: host.docker.internal:3306
+db_host: localhost:3306
+db_user: root
+db_pass: 
+db_name: test
+http_host: :5000
